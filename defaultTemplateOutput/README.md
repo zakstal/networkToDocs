@@ -1,0 +1,1 @@
+# sporttrade API docs (auto generated)

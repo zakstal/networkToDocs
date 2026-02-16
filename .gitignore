@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# generated output / artifacts
+apiOutput/
+
+# OS / editor
+.DS_Store
+*.log
+
+# temp
+.tmp/
+.temp/

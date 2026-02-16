@@ -1,0 +1,46 @@
+{
+    "name": "networktodocs",
+    "version": "1.0.0",
+    "description": "CLI to process recorded network/API call output into documentation and code templates.",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "networktodocs": "./index.js"
+    },
+    "scripts": {
+        "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js ./**/*.test.js",
+        "start": "node ./index.js",
+        "transform": "babel ./index.js -d ./indexOut.js"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^4.1.2",
+        "cli-spinners": "^2.6.1",
+        "commander": "^8.3.0",
+        "inquirer": "^8.2.0",
+        "inquirer-search-checkbox": "^1.0.0",
+        "inquirer-search-list": "^1.2.6",
+        "jscodeshift": "^0.14.0",
+        "lodash": "^4.17.21",
+        "mustache": "^4.2.0",
+        "ora": "^6.0.1",
+        "query-string": "^7.0.1",
+        "recast": "^0.22.0"
+    },
+    "devDependencies": {
+        "@babel/plugin-transform-modules-commonjs": "^7.15.4",
+        "jest": "^27.3.1",
+        "jest-environment-jsdom-sixteen": "^2.0.0",
+        "jest-environment-node": "^27.3.1"
+    },
+    "jest": {
+        "transform": {},
+        "testEnvironment": "node",
+        "injectGlobals": true,
+        "verbose": true,
+        "roots": [
+            "<rootDir>"
+        ]
+    }
+}
